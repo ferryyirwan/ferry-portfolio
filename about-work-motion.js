@@ -4,7 +4,7 @@
     const root = document.querySelector('body.about-v2');
     const timeline = root?.querySelector('#work .work-timeline');
     const entries = timeline ? [...timeline.querySelectorAll(':scope > .work-entry')] : [];
-    if (entries.length !== 2 || !window.matchMedia || !window.requestAnimationFrame) return;
+    if (entries.length < 2 || !window.matchMedia || !window.requestAnimationFrame) return;
 
     const groups = entries.flatMap(entry => [
       { element: entry.querySelector('.work-story-copy'), kind: 'text', current: 1, target: 1 },
